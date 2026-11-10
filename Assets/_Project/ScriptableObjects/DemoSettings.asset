@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fafa1b640994714b8c11846b1ae26b9, type: 3}
+  m_Name: AjustesDemo
+  m_EditorClassIdentifier: Companion.Infrastructure::Companion.Infrastructure.DemoSettings
+  halfAngle: 55
+  reach: 16
+  fillSeconds: 1.5
+  emptySeconds: 3
+  angleA: 270
+  angleB: 180
+  waitSeconds: 4
+  degreesPerSecond: 60
+  stopDistance: 8
+  shotDamage: 25
+  secondsBetweenShots: 1.5
+  firstShotDeviation: 1.5
+  joelShotDamage: 34
+  toTheRight: 1.5
+  behind: 1
+  margin: 1
+  reactionSeconds: 1
+  ellieShotDamage: 34
+  ellieSecondsBetweenShots: 1.5
+  permissionSecondsAfterJoelShot: 5
+  secondsUnseenShooting: 20
+  lowHealth: 40
+  hunterNearDistance: 4

@@ -1,0 +1,19 @@
+{
+    "name": "Companion.Infrastructure",
+    "rootNamespace": "Companion.Infrastructure",
+    "references": [
+        "Companion.Domain",
+        "Companion.Application",
+        "Companion.Presentation",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

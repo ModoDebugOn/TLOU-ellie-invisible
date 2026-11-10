@@ -1,0 +1,22 @@
+{
+    "name": "Companion.Editor",
+    "rootNamespace": "Companion.Editor",
+    "references": [
+        "Companion.Domain",
+        "Companion.Presentation",
+        "Companion.Infrastructure",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
